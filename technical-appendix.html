@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STEPS User Guide for FETP Stakeholders</title>
+  <style>
+    :root{
+      --wb-blue:#0072BC;
+      --wb-blue-dark:#005B94;
+      --ink:#102A43;
+      --muted:#52606D;
+      --bg:#F5F7FA;
+      --card:#FFFFFF;
+      --border:#D9E2EC;
+      --radius:14px;
+    }
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;}
+    header{background:linear-gradient(90deg,var(--wb-blue),var(--wb-blue-dark));color:#fff;padding:24px 18px;}
+    header h1{margin:0 0 8px 0;font-size:22px;letter-spacing:.2px;}
+    header p{margin:0;color:rgba(255,255,255,.92);max-width:980px;}
+    main{max-width:1040px;margin:0 auto;padding:18px;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 16px;margin:12px 0;box-shadow:0 10px 24px rgba(16,42,67,.06);}
+    h2{margin:0 0 10px 0;font-size:18px;}
+    h3{margin:14px 0 8px 0;font-size:16px;}
+    p{margin:8px 0;color:var(--ink);}
+    .muted{color:var(--muted);}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;background:#F0F4F8;border:1px solid var(--border);padding:1px 6px;border-radius:8px;font-size:13px;}
+    .grid{display:grid;grid-template-columns:1fr;gap:12px;}
+    @media (min-width: 900px){.grid{grid-template-columns:1fr 1fr;}}
+    .callout{border-left:5px solid var(--wb-blue);padding:10px 12px;background:#E6F2FB;border-radius:12px;}
+    a{color:var(--wb-blue);text-decoration:none;}
+    a:hover{text-decoration:underline;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>STEPS Decision Aid: Plain Language User Guide</h1>
+    <p>This guide explains how to use the STEPS web app to set a baseline, build a multi tier training portfolio, compare scenarios, generate scale up pathways, and download decision ready documents. It is written for non technical FETP stakeholders and programme decision makers.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>1. What STEPS does</h2>
+      <p>STEPS helps you plan and compare FETP scale up options. You enter training design choices, and STEPS calculates graduates by tier, costs, benefits, and summary economic metrics such as net benefit and benefit cost ratio. The app keeps baseline, scenarios, and pathways consistent so you can compare options fairly.</p>
+      <p class="muted">Good practice is to keep the planning horizon and discount rate consistent across baseline, scenarios, and pathways so results remain comparable.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>2. Settings tab</h2>
+        <p>The Settings tab contains national assumptions used everywhere else in the tool. These are common settings that apply to all tiers and all scenarios.</p>
+        <h3>How to use it</h3>
+        <p>Confirm the planning horizon, discount rate, and any national values that drive costing or benefit calculations. If you change Settings later, STEPS will update outputs automatically.</p>
+        <div class="callout">
+          <p>If you are unsure, start with recommended defaults, then adjust only a small number of settings at a time and review how results change.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>3. Configuration tab</h2>
+        <p>The Configuration tab is where you design one tier at a time. You choose the tier, then set the number of cohorts and trainees, completion rate, cost inputs, and operational features such as delivery mode, mentorship intensity, career incentive option, and expected response time. Response time has three selectable options: 30, 15, or 7 days.</p>
+        <h3>Applying to build a portfolio</h3>
+        <p>Click <span class="kbd">Apply / Configure</span> to add the selected tier to your current plan. You can then switch tiers and apply again. STEPS accumulates across tiers, which means you can build a realistic portfolio that includes Intermediate and Advanced at the same time. If you apply the same tier again, cohorts are added rather than replacing the earlier value.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>4. Planner tab</h2>
+      <p>The Planner helps you work from a baseline toward a target year. It has two main parts: a baseline editor and a pathway generator. It also shows a baseline versus scenario comparison panel to help you understand what changes when you change inputs.</p>
+
+      <h3>4.1 Baseline setup</h3>
+      <p>Baseline represents the status quo, meaning what happens if the programme continues on the current trajectory. In the baseline editor, enter baseline values for each tier: cohorts, trainees per cohort, completion rate, cost per trainee per month, career incentive, mentorship intensity, delivery mode, and expected response time.</p>
+      <p>After updating baseline values, click <span class="kbd">Save baseline</span>. A toast message appears in the bottom right to confirm the save.</p>
+
+      <h3>4.2 Baseline copy tools</h3>
+      <p><span class="kbd">Copy current settings to baseline</span> copies your current portfolio settings into baseline. This is useful if you have just built a plan and you want to treat it as the new reference point.</p>
+      <p><span class="kbd">Copy baseline to current configuration</span> loads the baseline tier values into the Configuration controls so you can start from the status quo and make incremental changes.</p>
+      <p><span class="kbd">Reset baseline to default</span> restores baseline values to tool defaults. Use this if you want to restart baseline editing.</p>
+
+      <h3>4.3 Generating pathways A, B, and C</h3>
+      <p>Click <span class="kbd">Generate pathways</span> to create three example pathways A, B, and C. These pathways are built from your baseline tier settings, including career incentives, mentorship intensity, delivery mode, and response time. The pathways are saved into Saved Scenarios so you can compare them, pin them, shortlist them, and export them.</p>
+      <p class="muted">Pathways are starting points. You can refine them by adjusting tier cohorts, delivery mode, mentorship intensity, and response time, then saving again.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>5. Results and Costing tabs</h2>
+        <p>The Results tab summarises outputs such as graduate counts and benefit outputs for the current portfolio. The Costing tab breaks down costs over time and by tier. These tabs update whenever you apply a configuration, load a saved scenario, or change baseline and scenario settings that affect calculations.</p>
+        <div class="callout">
+          <p>If you see a value that looks unexpected, go back to Configuration and confirm the tier values, especially cohorts and completion rate, then review whether you have applied the tier once or multiple times.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>6. National Simulation tab</h2>
+        <p>The National Simulation tab compares baseline versus the current plan at national scale. The incremental appraisal panel shows separate values for Intermediate graduates and Advanced graduates, and it also shows the combined Intermediate plus Advanced total. It reports incremental cost, incremental benefit, incremental net benefit, and incremental benefit cost ratio.</p>
+        <p>When you save or load scenarios that change Intermediate or Advanced settings, this panel updates automatically so the baseline versus scenario comparison remains accurate.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>7. Saved Scenarios and Top five</h2>
+      <p>Saved Scenarios is your decision set. When you save a scenario, STEPS stores the full tier parameter set, including career incentive, mentorship intensity, delivery mode, and response time. Portfolio scenarios store separate tier values for each tier included in the portfolio.</p>
+
+      <h3>7.1 Load, pin, and shortlist</h3>
+      <p>Use <span class="kbd">Load</span> to apply a scenario to the app. Use the pin and shortlist checkboxes to keep track of the most important scenarios. Pinned and shortlisted status is stored in your browser so it persists across reloads on the same device.</p>
+
+      <h3>7.2 Top five exports</h3>
+      <p>The Top five panel collects shortlisted scenarios. Use <span class="kbd">Download Top 5 (PDF)</span> for a compact summary. Use <span class="kbd">Download Top 5 (Word)</span> for a briefing pack format with a clean table and short narrative.</p>
+    </div>
+
+    <div class="card">
+      <h2>8. Downloads</h2>
+      <p>STEPS supports two Word downloads and a Top five PDF. Word documents are designed to be decision ready and suitable for briefing packs. The policy brief Word export produces a 3 to 5 page maximum narrative with tables that summarise baseline, scenario settings, and incremental appraisal results. The Top five Word export produces a concise table of shortlisted scenarios.</p>
+      <p class="muted">If a download does not start, ensure your browser allows downloads from this page.</p>
+    </div>
+
+    <div class="card">
+      <h2>9. Copilot tab</h2>
+      <p>The Copilot tab provides copy ready prompts that describe the baseline, the current plan, and the incremental changes. The prompts are written to support phased implementation to reach the target by 2030 and request a 3 to 5 page maximum policy brief written as continuous prose with headings and paragraphs.</p>
+    </div>
+
+    <div class="card">
+      <h2>10. Recommended workflow for planning meetings</h2>
+      <p>First, confirm Settings such as horizon and discount rate. Second, set baseline values in the Planner and click Save baseline. Third, build a portfolio in Configuration by applying Intermediate and Advanced, and apply Frontline if relevant. Fourth, review Results, Costing, and National Simulation. Fifth, save the scenario and generate pathways A, B, and C. Sixth, pin and shortlist the best options in Saved Scenarios and export the Top five and policy brief documents for decision meetings.</p>
+    </div>
+  </main>
+</body>
+</html>
